@@ -1,0 +1,30 @@
+{
+  "name": "pwa2apk",
+  "version": "1.0.0",
+  "description": "Convert any website/PWA into an installable Android APK using Trusted Web Activity (TWA)",
+  "main": "src/index.js",
+  "bin": {
+    "pwa2apk": "./bin/pwa2apk.js"
+  },
+  "scripts": {
+    "test": "node bin/pwa2apk.js --help"
+  },
+  "keywords": [
+    "pwa",
+    "apk",
+    "android",
+    "twa",
+    "trusted-web-activity",
+    "play-store"
+  ],
+  "author": "Tonihj77-T",
+  "license": "MIT",
+  "dependencies": {
+    "@bubblewrap/core": "^1.24.1",
+    "chalk": "^4.1.2",
+    "commander": "^13.1.0",
+    "node-fetch": "^2.7.0",
+    "ora": "^5.4.1",
+    "sharp": "^0.33.5"
+  }
+}
